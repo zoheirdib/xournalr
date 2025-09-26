@@ -1,0 +1,59 @@
+# Rust / Cargo
+/target
+**/target/
+**/*.rs.bk
+Cargo.lock
+
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Logs & debug
+*.log
+*.out
+*.err
+
+# Incremental compilation
+**/incremental/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Qt build artefacts
+*.qrc.depends
+*.qrc.cpp
+*.moc
+moc_*.cpp
+ui_*.h
+*.pro.user
+*.qmake.stash
+
+# Generated resources
+*.rcc
+*.qmlc
+*.jsc
+
+# Node (si jamais QML avec npm build)
+node_modules/
+dist/
+build/
+
+# PDFium local binary
+pdfium.dll
+pdfium.lib
+pdfium.pdb
+pdfium.exp
+
+# Backup
+*~

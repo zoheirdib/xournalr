@@ -1,0 +1,31 @@
+[workspace]
+members = [
+    "crates/app",
+    "crates/io_pdf",
+    "crates/core",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+
+[workspace.dependencies]
+# UI & windowing
+eframe = { version = "0.27", default-features = false, features = ["wgpu"] }
+egui = "0.27"
+
+# PDF rendering via PDFium (rapide & qualité)
+pdfium-render = { version = "0.8" }
+
+# utilitaires
+anyhow = "1"
+image = "0.25"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# logging (optionnel)
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt","env-filter"] }
+
+# file picker
+rfd = "0.14"

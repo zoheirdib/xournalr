@@ -1,0 +1,15 @@
+[package]
+name = "xournalr-app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe.workspace = true
+egui.workspace = true
+anyhow.workspace = true
+image.workspace = true
+xournalr-io-pdf = { path = "../io_pdf" }
+xournalr-core = { path = "../core" }
+tracing.workspace = true
+tracing-subscriber.workspace = true
+rfd.workspace = true

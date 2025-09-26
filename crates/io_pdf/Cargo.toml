@@ -1,0 +1,9 @@
+[package]
+name = "xournalr-io-pdf"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pdfium-render.workspace = true
+anyhow.workspace = true
+image.workspace = true
